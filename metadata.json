@@ -1,0 +1,7 @@
+{
+  "name": "FarAva",
+  "description": "An interactive sandbox for FarAva's native audio and function calling.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
